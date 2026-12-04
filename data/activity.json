@@ -1,5 +1,13 @@
 [
   {
+    "id": "PULSE-20261204212820Z",
+    "timestamp": "2026-12-04T21:28:20Z",
+    "type": "pulse",
+    "title": "Daily pulse recorded",
+    "detail": "Scheduler is healthy; no world data was collected.",
+    "status": "verified"
+  },
+  {
     "id": "PULSE-20261203155038Z",
     "timestamp": "2026-12-03T15:50:38Z",
     "type": "pulse",
