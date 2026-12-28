@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "run_status": "heartbeat-only",
-  "last_run": "2026-12-27T18:27:53Z",
+  "last_run": "2026-12-28T23:21:03Z",
   "world_data_updated": false,
   "live_sources_checked": 0,
   "message": "Scheduler is healthy; no world data was collected.",
